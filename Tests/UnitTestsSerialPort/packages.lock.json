@@ -10,9 +10,9 @@
       },
       "nanoFramework.Hardware.Esp32": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.22, 2.0.0-preview.22]",
-        "resolved": "2.0.0-preview.22",
-        "contentHash": "TxSra8dBLuMfVgbbdFa95t1rsDHoEzAn5DKKxaB1dASIlM0Md/yCAYGkRkvdH2Ob1PLUK7QzuD+RqDo4DWaaxQ=="
+        "requested": "[2.0.0-preview.24, 2.0.0-preview.24]",
+        "resolved": "2.0.0-preview.24",
+        "contentHash": "ZdtDU7OhEyGaE8R7FxHTn38zh4vwQDczBjaMxAaIEiKjX56mLPRKrk0hLVFurk4pY6BR8ZA91TYED0PPvzJTqQ=="
       },
       "nanoFramework.Runtime.Events": {
         "type": "Direct",
