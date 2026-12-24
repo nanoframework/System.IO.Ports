@@ -20,8 +20,8 @@ This package requires a target with System.IO.Ports native contract hash $native
     <tags>nanoFramework C# csharp netmf netnf System.IO.Ports nfnc-$nativeContractHash$</tags>
     <dependencies>
       <group targetFramework=".NETnanoFramework1.0">
-        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.137" />
-        <dependency id="nanoFramework.Runtime.Events" version="2.0.0-preview.25" />
+        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.149" />
+        <dependency id="nanoFramework.Runtime.Events" version="2.0.0-preview.26" />
         <dependency id="nanoFramework.System.IO.Streams" version="2.0.0-preview.36" />
       </group>
     </dependencies>
